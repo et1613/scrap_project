@@ -1,0 +1,30 @@
+🎓 KAYNAKLAR
+
+BeautifulSoup: Official docs + Real Python tutorial
+Selenium: Selenium with Python docs
+FastAPI: Official tutorial (mükemmel)
+SQLAlchemy: ORM tutorial
+React: React.dev (yeni dokümantasyon)
+Docker: Docker Curriculum
+
+Tuzak 1: Kopyala-yapıştır
+
+❌ ChatGPT'den kod al, çalıştır, anlamadan geç
+✅ Her satırı oku, ne yaptığını anla, kendin yaz
+
+Tuzak 2: Mükemmeliyetçilik
+
+❌ İlk seferde mükemmel kod yazmaya çalış
+✅ Önce çalışır yap, sonra refactor et
+
+Tuzak 3: Dokümantasyon okumamak
+
+❌ Direkt kod yazmaya başla
+✅ Önce 30 dk dokümantasyon oku
+
+Tuzak 4: Test etmemek
+
+❌ Kod yazdım, çalışıyordur
+✅ Her fonksiyonu manuel test et
+
+bunlara dikkat et emirim
